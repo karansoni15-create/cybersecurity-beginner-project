@@ -1,6 +1,15 @@
 # cybersecurity-beginner-project
 
-A beginner-friendly cybersecurity toolkit built in Python. This project includes practical tools to help you learn core cybersecurity concepts hands-on.
+
+## At a glance
+
+| | |
+|---|---|
+| **What it is** | Four small Python command-line tools for learning security basics: a password strength checker, a Caesar cipher, a multi-threaded TCP port scanner and a hash generator. |
+| **Why it matters** | Each tool shows one core idea in a few dozen lines: what makes a password strong, why classical ciphers break, how open ports are found, and how hashes check integrity. |
+| **How it works** | Plain Python standard library (`hashlib`, `socket`, `threading`, `re`), one script per tool, no packages to install. |
+| **Run it** | `python port_scanner.py` (or any of the other three scripts) |
+| **Limits** | Learning tools, not production software. Only scan systems you own or have permission to test. |
 
 ---
 
