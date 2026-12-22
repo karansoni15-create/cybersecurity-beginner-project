@@ -82,7 +82,7 @@ Generate and verify cryptographic hashes:
 ---
 
 ## 📝 License
-MIT License — free to use, modify, and distribute.
+MIT License, see [LICENSE](LICENSE).
 
 ---
 
